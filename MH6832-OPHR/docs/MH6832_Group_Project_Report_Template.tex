@@ -1,0 +1,38 @@
+% Compile with pdfLaTeX (twice for citations) or latexmk -pdf.
+% Replace the bracketed fields and each \prompt{...} with your own text.
+% Limit: five pages including figures and tables. References are extra.
+\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=.95in,bottom=.95in,left=1in,right=1in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\linespread{1.08}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\newcommand{\prompt}[1]{\textit{#1}}
+
+\begin{document}
+
+\begin{center}
+  {\large\bfseries [MH6832] Reinforcement Learning for Finance}\par
+  Nanyang Technological University, Trimester 1 2026\par
+  \medskip
+  {\Large\bfseries [Your project title]}\par
+  Group [number] \enspace---\enspace [Names of all team members]
+\end{center}
+
+% Enter the full citation in the References section. Use \cite for cross-references.
+\textbf{Selected paper}\quad [Paper title]~\cite{selected-paper}
+
+
+
+% Add any figures or tables alongside the result they support.
+% Add further references as \bibitem entries in the same environment.
+\begin{thebibliography}{9}
+\bibitem{selected-paper}
+[Authors]. \emph{[Paper title]}. [Conference or journal], [year].
+\end{thebibliography}
+
+\end{document}
