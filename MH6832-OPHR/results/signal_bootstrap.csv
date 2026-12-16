@@ -1,0 +1,2 @@
+config,paired_days,replicates,seed,point_difference,ci95_low,ci95_high
+oracle_minus_rule,89,1000,6832,3.4315,0.00415,8.304575
