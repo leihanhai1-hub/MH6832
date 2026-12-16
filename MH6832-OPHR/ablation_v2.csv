@@ -1,8 +1,0 @@
-﻿case,fixes_on,total_return,sharpe,mdd,ann_vol,n_hedge,n_trade,dir_short,dir_flat,dir_long,max_step
-官方原样,-,0.024,1.4162,0.0152,0.0703,86,4,2151,0,0,0.3333995715856233
-+iv_scale,iv_scale,-0.0547,-6.2048,0.0611,0.037,30,266,1372,311,468,0.0729999715975751
-+delta_unit,"iv_scale,delta_unit",-0.054,-6.4792,0.0607,0.0349,30,266,1372,311,468,0.07166391410258299
-+perp_fee,"iv_scale,delta_unit,perp_fee",-0.0543,-6.5105,0.061,0.0349,30,266,1372,311,468,0.07166391410258299
-+reversal,"iv_scale,delta_unit,perp_fee,reversal",-0.0463,-7.4457,0.0525,0.0259,29,288,1372,311,468,0.03023741844890182
-+rollover,"iv_scale,delta_unit,perp_fee,reversal,rollover",-0.0463,-7.4033,0.0526,0.0261,29,288,1372,311,468,0.03023741844890182
-全部修复,"iv_scale,delta_unit,perp_fee,reversal,rollover",-0.0463,-7.4033,0.0526,0.0261,29,288,1372,311,468,0.03023741844890182
